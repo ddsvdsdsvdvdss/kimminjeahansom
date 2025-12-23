@@ -1,0 +1,5 @@
+{
+  "name": "기사 싸움(본 프로젝트)",
+  "description": "A physics-based 2D fighting game where two drunken knights clash in a medieval tavern. Features clumsy movements, inertia-driven physics, and intense pixel-art combat.",
+  "requestFramePermissions": []
+}
